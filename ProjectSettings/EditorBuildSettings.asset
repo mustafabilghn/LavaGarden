@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_LavaGarden/Scenes/Island_Prototype.unity
-    guid: fde6ecf0d78b29c4399cdfeb185f5cb5
+    path: Assets/_Tidebound/Scenes/Tidebound_Prototype.unity
+    guid: a7500b7b59b248e4fa23b49865f94901
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
